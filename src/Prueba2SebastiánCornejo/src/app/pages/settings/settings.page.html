@@ -1,0 +1,16 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Configuraciones</ion-title>
+    <ion-buttons slot="end">
+      <ion-button routerLink="/">Inicio</ion-button>
+      <ion-button routerLink="/manage">Gestión</ion-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <ion-item>
+    <ion-label>Permitir eliminar citas en el inicio</ion-label>
+    <ion-toggle [checked]="allowDeleteOnHome" (ionChange)="onToggle($event)"></ion-toggle>
+  </ion-item>
+</ion-content>

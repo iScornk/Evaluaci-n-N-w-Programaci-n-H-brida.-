@@ -1,0 +1,21 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Citas</ion-title>
+    <ion-buttons slot="end">
+      <ion-button routerLink="/settings">⚙️</ion-button>
+      <ion-button routerLink="/manage">Gestión</ion-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <app-quote-card
+    [quote]="quote"
+    [showDelete]="allowDeleteOnHome"
+    (delete)="deleteFromHome($event)"
+  ></app-quote-card>
+
+  <ion-button expand="block" (click)="refreshRandom()">
+    Otra cita
+  </ion-button>
+</ion-content>

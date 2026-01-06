@@ -1,0 +1,26 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Gestión de citas</ion-title>
+    <ion-buttons slot="end">
+      <ion-button routerLink="/">Inicio</ion-button>
+      <ion-button routerLink="/settings">⚙️</ion-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <app-quote-form (add)="addQuote($event)"></app-quote-form>
+
+  <ion-list>
+    <ion-item *ngFor="let q of quotes">
+      <ion-label>
+        <div>{{ q.text }}</div>
+        <small>{{ q.author }}</small>
+      </ion-label>
+
+      <ion-button fill="clear" color="danger" slot="end" (click)="deleteQuote(q.id)">
+        🗑️
+      </ion-button>
+    </ion-item>
+  </ion-list>
+</ion-content>
