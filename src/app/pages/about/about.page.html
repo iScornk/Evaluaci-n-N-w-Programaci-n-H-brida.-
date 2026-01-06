@@ -1,0 +1,65 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Cómo funciona</ion-title>
+    <ion-buttons slot="end">
+      <ion-button routerLink="/">Inicio</ion-button>
+      <ion-button routerLink="/manage">Gestión</ion-button>
+      <ion-button routerLink="/settings">⚙️</ion-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  <ion-card>
+    <ion-card-header>
+      <ion-card-title>Inicio</ion-card-title>
+    </ion-card-header>
+    <ion-card-content>
+      <ul>
+        <li>Muestra una cita aleatoria (frase + autor).</li>
+        <li>Botón <b>“Otra cita”</b> para cambiar la cita.</li>
+        <li>Si está permitido, aparece <b>“Borrar”</b> para eliminar la cita desde el inicio.</li>
+      </ul>
+    </ion-card-content>
+  </ion-card>
+
+  <ion-card>
+    <ion-card-header>
+      <ion-card-title>Gestión de citas</ion-card-title>
+    </ion-card-header>
+    <ion-card-content>
+      <ul>
+        <li>Formulario para agregar una cita (Cita y Autor).</li>
+        <li>Lista con todas las citas guardadas.</li>
+        <li>Botón 🗑️ para eliminar una cita.</li>
+      </ul>
+      <p><b>Validaciones:</b> Cita mínimo 5 caracteres, Autor mínimo 2 caracteres.</p>
+    </ion-card-content>
+  </ion-card>
+
+  <ion-card>
+    <ion-card-header>
+      <ion-card-title>Configuraciones</ion-card-title>
+    </ion-card-header>
+    <ion-card-content>
+      <ul>
+        <li>Toggle para permitir o no el borrado desde Inicio.</li>
+        <li>Al activarlo/desactivarlo, en Inicio aparece/desaparece el botón <b>“Borrar”</b>.</li>
+      </ul>
+    </ion-card-content>
+  </ion-card>
+
+  <ion-card>
+    <ion-card-header>
+      <ion-card-title>Persistencia</ion-card-title>
+    </ion-card-header>
+    <ion-card-content>
+      <ul>
+        <li>Las citas se guardan con SQLite (en web, usando almacenamiento del navegador).</li>
+        <li>Si recargas la página, las citas deberían mantenerse.</li>
+      </ul>
+    </ion-card-content>
+  </ion-card>
+
+</ion-content>
